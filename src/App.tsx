@@ -4,6 +4,12 @@ import "./index.css";
 
 const timeline = [
   {
+    year: "2016–2020",
+    title: "B.Tech in Computer Science and Engineering",
+    copy: "Studied Computer Science and Engineering at the Indian Institute of Technology Bhubaneswar.",
+    href: "https://www.iitbbs.ac.in",
+  },
+  {
     year: "2018",
     title: "Google Summer of Code",
     copy: "Worked with CERN-HSF on large-scale batch computing orchestration and visualization through Jupyter Notebook.",
@@ -17,8 +23,8 @@ const timeline = [
   },
   {
     year: "2020",
-    title: "Graduated and joined Amazon",
-    copy: "Graduated from IIT Bhubaneswar with a B.Tech in Computer Science and Engineering, then joined Amazon as an SDE-1.",
+    title: "Joined Amazon",
+    copy: "Started my professional career at Amazon as an SDE-1.",
   },
   {
     year: "Later",
