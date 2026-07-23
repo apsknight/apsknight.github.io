@@ -22,12 +22,17 @@ const timeline = [
     href: "https://twitter.com/apsknight_/status/1102099261716520960?s=20",
   },
   {
+    year: "Summer 2019",
+    title: "Amazon internship",
+    copy: "Spent the summer interning at Amazon in Bangalore.",
+  },
+  {
     year: "2020",
     title: "Joined Amazon",
     copy: "Started my professional career at Amazon as an SDE-1.",
   },
   {
-    year: "Later",
+    year: "July 2022",
     title: "Promoted to SDE-2",
     copy: "Continued building and operating distributed and serverless systems at Amazon.",
   },
