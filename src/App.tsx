@@ -42,6 +42,11 @@ const timeline = [
     copy: "Moved from Bangalore to Bellevue, Washington, and started exploring the trails of the Pacific Northwest.",
   },
   {
+    year: "Dec 2026",
+    title: "Promoted to Senior Software Development Engineer",
+    copy: "Became a Senior Software Development Engineer at AWS, working on Amazon SageMaker AI.",
+  },
+  {
     year: "Now",
     title: "Amazon SageMaker AI",
     copy: "Working on SageMaker HyperPod and building resilient clusters for large-scale LLM training and inference.",
@@ -80,9 +85,9 @@ function App() {
         <p className="hello">Hello, I’m</p>
         <h1>Aman Pratap Singh.</h1>
         <p className="lede">
-          I’m a software engineer living in Bellevue, Washington. I work as an
-          SDE-2 at Amazon SageMaker AI, where I help build resilient clusters
-          for large-scale LLM training and inference on{" "}
+          I’m a Senior Software Development Engineer at AWS, living in Bellevue,
+          Washington. I work on Amazon SageMaker AI, where I help build resilient
+          clusters for large-scale LLM training and inference on{" "}
           <a
             href="https://aws.amazon.com/sagemaker/hyperpod/"
             target="_blank"
